@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-size: 24px;
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: floralwhite;
+
+}
+
+.main_grid {
+    display: grid;
+    grid-template-columns: 1fr repeat(2, minmax(auto, 25em)) 1fr;
+
+}
+
+header {
+     background-image: url("img/header_back.jpg"); 
+    background-size: cover;
+    height: 100vh;
+    grid-column: 1/ -1;
+    color: azure;
+    display: flex;
+    flex-direction: column;
+    box-shadow: inset 0 0 0 1000px rgb(0, 0, 0, .5);
+
+}
+
+nav {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    height: 100%;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+
+
+}
+
+.menu ul li {
+    padding: 1em 2em;
+}
+
+.menu ul li a:hover {
+    color: chocolate;
+    transition: .9;
+}
+
+.banner {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner h1 {
+    font-size: 72px;
+}
+
+.banner p {
+    font-size: 22px;
+    text-align: center;
+    max-width: 40%;
+    padding: 50px 0;
+
+}
+
+.button {
+    background: orangered;
+    color: aqua;
+    padding: 15px 50px;
+    text-align: center;
+    margin-top: 20px;
+}
+.item_info p{
+    margin-top: 10px;
+}
+
+.clothes {
+    height: 15vh;
+    grid-column: 2/ -2;
+    display: flex;
+    flex-direction: column;
+    padding-top: 150px;
+    padding-bottom: 100px;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.clothes p {
+    align-items: center;
+    padding: 20px;
+}
+.contentInfo{
+    grid-column: 2/-2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 75px;
+}
+
+.tiles {
+    display: grid;
+    gap: 40px;
+    grid-column: 2/ -2;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-bottom: 100px;
+}
+ a{
+    text-decoration: none;
+    color: white;
+
+}
+.contactsinf a{
+    color: black;
+}
+
+.item {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    overflow: hidden;
+    text-align: center;
+    border: 2px solid black;
+    padding: 15px;
+}
+.item_info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.contactsinf{
+    grid-column: 2/-2;
+    display: flex;
+    height: 15vh;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 150px 0;
+}
+#request{
+    grid-column: 2/-2;
+    display: flex;
+    flex-direction: column;
+}
+input{
+    box-sizing: border-box;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid black;
+    font-size: 18px;
+    padding: 20px 5px;
+    margin: 30px 0;
+}
+input:focus{
+    outline: none;
+
+}
+#map_desc{
+    grid-column: 2/-2;
+    padding-top: 100px;
+}
+#submit{
+    background: black;
+    color: white;
+    align-self: center;
+    border-radius: 40px;
+}
+iframe{
+    grid-column: 1/-1;
+    width: 100%;
+    height: 50vh;
+}
+
+footer {
+    grid-column: 1/ -1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: floralwhite;
+    height: 30vh;
+    background: black;
+    
+}
+.item img{
+    grid-column: 1/ -1;
+    grid-row: 1/ -1;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+
+}
+.item_overlay{
+    z-index: 2;
+      grid-column: 1/ -1;
+    grid-row: 1/ -1;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+    background: rgba(0, 0, 0, 0.281);
+}
+.item:hover .item_img{
+    transform: scale(1.15);
+    transition: .5s;
+}
+footer p {
+    padding: 20px 0;
+
+}
+.social_contacts{
+    display: flex;
+    width: 10vw;
+    justify-content: space-around;
+}
+.social_contacts a:hover{
+    transition: 0.9s;
+    color: orangered;
+}
+
+.shoppp {
+    background-image: url('img/shop_header_back.jpg');
+}
+.about_bg {
+    background-image: url('img/about_header_back.jpg');
+}
+.contacts_bg{
+    background-image: url('img/contacts_header_back.jpg');
+}
